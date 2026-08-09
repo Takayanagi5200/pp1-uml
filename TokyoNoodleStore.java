@@ -2,15 +2,12 @@ public class TokyoNoodleStore extends NoodleStore{
     
     @Override
     public Noodle createNoodle(String type){
-        if(type == "うどん"){
+        if("うどん".equals(type)){
             return new TokyoUdon(type);
         }
-        if(type == "そば"){
+        if("そば".equals(type)){
             return new TokyoSoba(type);
         }else return null;
     }
-    public void orderNoodle(String noodle){
-        createNoodle(noodle);
-        prepare();
-    }
+    
 }

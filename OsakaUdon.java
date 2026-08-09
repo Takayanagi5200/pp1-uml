@@ -1,5 +1,5 @@
 public class OsakaUdon extends Noodle{
-    final String condiment = "ちくわ";
+    final String condiment = "カマボコ";
     OsakaUdon(String name){
         this.name = name;
     }

@@ -1,7 +1,11 @@
 public abstract class NoodleStore {
-    public void orderNoodle(String noodle){
-        createNoodle(String type);
-        prepare();
+
+    public Noodle orderNoodle(String noodle){
+        //orderNoodle内部ではcreateNoodleとprepareを呼び出す
+        Noodle orderedNoodle = createNoodle(noodle);
+        //prepare();
+        orderedNoodle.prepare();
+        return  orderedNoodle;
     }
     public abstract Noodle createNoodle(String type);
 }

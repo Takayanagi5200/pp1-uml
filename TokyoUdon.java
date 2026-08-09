@@ -1,5 +1,5 @@
 public class TokyoUdon extends Noodle{
-    final String condiment = "ちくわ";
+    final String condiment = "チクワ";
     TokyoUdon(String name){
         this.name = name;
     }
